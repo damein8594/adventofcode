@@ -1,0 +1,13 @@
+if 
+
+while 
+
+for 
+
+lists
+
+[apple,banana,123]
+
+string "asdf"
+integer 234
+boolean true/false
